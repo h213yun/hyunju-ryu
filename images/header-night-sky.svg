@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 34">
+  <rect width="120" height="34" fill="#10183d"/>
+  <path fill="#192653" d="M0 27Q28 5 58 16T120 8V18Q90 35 62 23T0 33Z"/>
+  <defs><path id="star" d="M0-1Q.14-.15 1 0 .14.15 0 1-.14.15-1 0-.14-.15 0-1Z"/></defs>
+  <use href="#star" transform="translate(16 16) scale(5)" fill="#ffdf80"/>
+  <use href="#star" transform="translate(36 22) scale(2.2)" fill="#e0b851"/>
+  <use href="#star" transform="translate(54 10) scale(3.2)" fill="#ffe9a6"/>
+  <use href="#star" transform="translate(77 19) scale(6.6)" fill="#ffdf80"/>
+  <use href="#star" transform="translate(102 12) scale(2.6)" fill="#e0b851"/>
+  <use href="#star" transform="translate(7 23) scale(2)" fill="#f3cb67"/>
+  <use href="#star" transform="translate(28 12) scale(2.7)" fill="#e0b851"/>
+  <use href="#star" transform="translate(45 17) scale(2.5)" fill="#ffe9a6"/>
+  <use href="#star" transform="translate(64 22) scale(2)" fill="#f3cb67"/>
+  <use href="#star" transform="translate(90 13) scale(3)" fill="#ffe9a6"/>
+  <use href="#star" transform="translate(113 19) scale(2.2)" fill="#f3cb67"/>
+</svg>
